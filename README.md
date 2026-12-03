@@ -4,6 +4,8 @@ Code, pre-specified plans, per-episode decision records and result files for the
 
 > Zhakypbekov, S.; Bykov, A.; Abzhanova, A.; Imanbekova, T.; Lavrov, E.; Shaikemelova, A.; Mametova, R. Missing versus Non-Confirming Neighbour Evidence in Sparse Seismic Alarm Triage: A Criteria-Governed Rule Tested at Kazakhstan and Alaska Stations.
 
+Archive: https://doi.org/10.5281/zenodo.24781527. `MANIFEST_PAPER1.md` maps the tables and figures to scripts and result files.
+
 Run from the repository root with Python 3.12 and `pip install -r requirements.txt`:
 
 | Part of the paper | Command |
