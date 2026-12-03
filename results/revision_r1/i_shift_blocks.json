@@ -1,0 +1,231 @@
+{
+ "IU_MAKZ": {
+  "MK31": {
+   "decoupled_yes": 0.0069,
+   "ci95_week_blocks": [
+    0.0066,
+    0.0071
+   ],
+   "poisson": 0.0066,
+   "minus_poisson_ci95": [
+    -0.0,
+    0.0005
+   ],
+   "lower_bound_unmatched_triggers": 0.0039,
+   "range_over_shifts": [
+    0.006,
+    0.0083
+   ],
+   "quarters(shift,poisson)": [
+    [
+     "2023-01-01",
+     0.007,
+     0.007
+    ],
+    [
+     "2023-04-01",
+     0.006,
+     0.006
+    ],
+    [
+     "2023-07-01",
+     0.008,
+     0.007
+    ],
+    [
+     "2023-10-01",
+     0.007,
+     0.007
+    ]
+   ],
+   "weeks": 53
+  },
+  "KURK": {
+   "decoupled_yes": 0.0622,
+   "ci95_week_blocks": [
+    0.0568,
+    0.0681
+   ],
+   "poisson": 0.0653,
+   "minus_poisson_ci95": [
+    -0.0073,
+    0.0018
+   ],
+   "lower_bound_unmatched_triggers": 0.0443,
+   "range_over_shifts": [
+    0.0538,
+    0.0667
+   ],
+   "quarters(shift,poisson)": [
+    [
+     "2023-01-01",
+     0.079,
+     0.086
+    ],
+    [
+     "2023-04-01",
+     0.05,
+     0.052
+    ],
+    [
+     "2023-07-01",
+     0.05,
+     0.052
+    ],
+    [
+     "2023-10-01",
+     0.073,
+     0.074
+    ]
+   ],
+   "weeks": 53
+  },
+  "WUS": {
+   "decoupled_yes": 0.4758,
+   "ci95_week_blocks": [
+    0.4454,
+    0.507
+   ],
+   "poisson": 0.5453,
+   "minus_poisson_ci95": [
+    -0.0866,
+    -0.0515
+   ],
+   "lower_bound_unmatched_triggers": 0.4288,
+   "range_over_shifts": [
+    0.4627,
+    0.4907
+   ],
+   "quarters(shift,poisson)": [
+    [
+     "2023-01-01",
+     0.455,
+     0.557
+    ],
+    [
+     "2023-04-01",
+     0.631,
+     0.729
+    ],
+    [
+     "2023-07-01",
+     0.435,
+     0.492
+    ],
+    [
+     "2023-10-01",
+     0.368,
+     0.382
+    ]
+   ],
+   "weeks": 53
+  }
+ },
+ "AK": {
+  "MK31": {
+   "decoupled_yes": 0.008,
+   "ci95_week_blocks": [
+    0.0076,
+    0.0084
+   ],
+   "poisson": 0.0081,
+   "minus_poisson_ci95": [
+    -0.0005,
+    0.0003
+   ],
+   "lower_bound_unmatched_triggers": 0.0058,
+   "range_over_shifts": [
+    0.0061,
+    0.0112
+   ],
+   "quarters(shift,poisson)": [
+    [
+     "2023-01-01",
+     0.008,
+     0.008
+    ],
+    [
+     "2023-04-01",
+     0.008,
+     0.008
+    ],
+    [
+     "2023-10-01",
+     0.008,
+     0.008
+    ]
+   ],
+   "weeks": 41
+  },
+  "KURK": {
+   "decoupled_yes": 0.0691,
+   "ci95_week_blocks": [
+    0.0621,
+    0.0767
+   ],
+   "poisson": 0.0671,
+   "minus_poisson_ci95": [
+    -0.004,
+    0.0093
+   ],
+   "lower_bound_unmatched_triggers": 0.0593,
+   "range_over_shifts": [
+    0.0555,
+    0.08
+   ],
+   "quarters(shift,poisson)": [
+    [
+     "2023-01-01",
+     0.08,
+     0.071
+    ],
+    [
+     "2023-04-01",
+     0.053,
+     0.053
+    ],
+    [
+     "2023-10-01",
+     0.073,
+     0.073
+    ]
+   ],
+   "weeks": 36
+  },
+  "WUS": {
+   "decoupled_yes": 0.0489,
+   "ci95_week_blocks": [
+    0.0412,
+    0.0569
+   ],
+   "poisson": 0.0518,
+   "minus_poisson_ci95": [
+    -0.0093,
+    0.0036
+   ],
+   "lower_bound_unmatched_triggers": 0.0419,
+   "range_over_shifts": [
+    0.0389,
+    0.0544
+   ],
+   "quarters(shift,poisson)": [
+    [
+     "2023-01-01",
+     0.07,
+     0.077
+    ],
+    [
+     "2023-04-01",
+     0.049,
+     0.048
+    ],
+    [
+     "2023-10-01",
+     0.034,
+     0.037
+    ]
+   ],
+   "weeks": 40
+  }
+ }
+}
